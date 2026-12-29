@@ -1,0 +1,16 @@
+{
+  "name": "thienan-tai-chinh",
+  "owner": {
+    "name": "Phòng Tài chính"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng Tài chính: 3 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-tai-chinh",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng Tài chính: 3 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
