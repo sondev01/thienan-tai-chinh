@@ -12,6 +12,7 @@ description: Hỗ trợ chuyên viên Tài chính lập dự báo dòng tiền t
 ## Dự báo
 
 Khoản thu ghi ngày tiền **về tài khoản**, không phải ngày ký nghiệm thu. Dùng lịch sử trả chậm của từng khách. Khoản chi hay quên: thuế, bảo hiểm, lãi vay, lương tháng 13, trả gốc, bảo lãnh. Có kịch bản thận trọng.
+Ngày chi rơi vào cuối tuần, lễ thì kéo về ngày làm việc trước đó và hỏi giờ cắt lệnh của ngân hàng. Khách xin chiết khấu trả sớm: so số tiền bớt với lãi vay tiết kiệm đúng số ngày sớm.
 
 ## So thực tế
 
@@ -47,7 +48,7 @@ Số dư "dùng được" = số dư trừ phần tạm ứng chưa chi của c�
 
 ```text
 python scripts/tuoi_no.py phai_thu.csv --ngay 2027-01-04 -o tuoi_no.xlsx
-Cột: khach, chung_tu, han, so_tien
+Cột: khach, chung_tu, han, so_tien   (tùy chọn: da_tra, được trừ vào so_tien). Tiền khách ứng trước không tự bù trừ.
 ```
 
 ## Bàn giao
